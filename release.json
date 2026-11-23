@@ -4,7 +4,7 @@
     "repo": "WLED-Firmware-Collection",
     "branch": "main"
   },
-  "updated_at": "2026-11-22T10:23:28.570Z",
+  "updated_at": "2026-11-23T08:33:02.262Z",
   "models": [
     {
       "id": "DOM-WLE-ACLE",
@@ -16,10 +16,10 @@
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": [
-          "1.1.0-beta1"
+          "16.0.1-beta1"
         ]
       },
       "variants": 1
@@ -34,7 +34,7 @@
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -50,7 +50,7 @@
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -66,7 +66,7 @@
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -82,7 +82,7 @@
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -98,39 +98,39 @@
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
-      "variants": 1
+      "variants": 2
     },
     {
       "id": "DOM-WLE-12P",
       "name": "DOM-WLE-12P",
       "chip": "ESP32",
-      "bin": "wled_812DM",
+      "bin": "wled_WLE_ADM",
       "flashMb": 4,
       "note": "4MB · WLED 12P",
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
-      "variants": 1
+      "variants": 2
     },
     {
       "id": "DOM-WLE-18P",
       "name": "DOM-WLE-18P",
       "chip": "ESP32",
-      "bin": "wled_818DM",
+      "bin": "wled_WLE_18P",
       "flashMb": 4,
       "note": "4MB · WLED 18P",
       "series": "普通",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -146,7 +146,7 @@
       "series": "ETH",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -162,7 +162,7 @@
       "series": "ETH",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -178,7 +178,7 @@
       "series": "ETH",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -194,7 +194,7 @@
       "series": "ETH",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": []
       },
@@ -210,10 +210,10 @@
       "series": "ETH",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": [
-          "1.1.0-beta1"
+          "16.0.1-beta1"
         ]
       },
       "variants": 2
@@ -228,10 +228,10 @@
       "series": "ETH",
       "bins": {
         "stable": [
-          "1.0.0"
+          "16.0.1"
         ],
         "beta": [
-          "1.1.0-beta1"
+          "16.0.1-beta1"
         ]
       },
       "variants": 2
@@ -240,154 +240,142 @@
   "bins": {
     "wled_804DM": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 49,
-        "checksum": "87c40fd30ba863390ee023039989a60e9633caf88f541b3dd3f62cf2d62be114",
+        "size": 1324368,
+        "checksum": "4061a62f3f7fc204e92aac68f50843bb9afbbf80b1abcd77931cf08198d819d1",
         "description": "WLED wled_804DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_804DM/stable/wled_804DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_804DM/stable/wled_804DM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_804DM/stable/wled_804DM_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_804DM/stable/wled_804DM_16.0.1.bin"
       }
     ],
     "wled_806DM": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 49,
-        "checksum": "6e63f8572e4aa8ffbde71df8b3d4257501553c5d2f8c3fed4cdd5274bbc4ecf7",
+        "size": 1324368,
+        "checksum": "9120ce6d35177bdf8c39c8a4013a97caafe0054996a8d6a6d71df21a09cf21e3",
         "description": "WLED wled_806DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_806DM/stable/wled_806DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_806DM/stable/wled_806DM_1.0.0.bin"
-      }
-    ],
-    "wled_812DM": [
-      {
-        "version": "1.0.0",
-        "channel": "stable",
-        "factory": false,
-        "size": 49,
-        "checksum": "abae9e693a07182fcbe5f2c9b7fabd7b944934bed0c995cffd88b1ba0ce7f342",
-        "description": "WLED wled_812DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_812DM/stable/wled_812DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_812DM/stable/wled_812DM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_806DM/stable/wled_806DM_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_806DM/stable/wled_806DM_16.0.1.bin"
       }
     ],
     "wled_815DM": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 49,
-        "checksum": "029d68e5a113db28a4802efc49de80dafc41fc42ddb5ba5b45c6191cbccbe433",
+        "size": 1324288,
+        "checksum": "9282195095f0068778952cc15f616ac6c624efce9541f7aa328dfbb6f8fd5713",
         "description": "WLED wled_815DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_815DM/stable/wled_815DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_815DM/stable/wled_815DM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_815DM/stable/wled_815DM_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_815DM/stable/wled_815DM_16.0.1.bin"
       }
     ],
     "wled_816DM": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 49,
-        "checksum": "c70307d5cfa9722557dd776e1710f91c4c19b20ec8109c1f0f2cc3737b68cc10",
+        "size": 1324368,
+        "checksum": "5ccf94f4ffbb507e7ea709b5dce3c51480ea3e4b6fb26ddc0a537bd0fac22c84",
         "description": "WLED wled_816DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_816DM/stable/wled_816DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_816DM/stable/wled_816DM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_816DM/stable/wled_816DM_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_816DM/stable/wled_816DM_16.0.1.bin"
       }
     ],
-    "wled_818DM": [
+    "wled_WLE_18P": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 49,
-        "checksum": "c74d5a8ff92c7fe8f3f81d40a147334ee8587e403a50c08c81cef396f88e91c2",
+        "size": 1305248,
+        "checksum": "eabf34bc7ee7d1a53722fae2c2c63fd980e5c4cb5b07c257fd72cf0110b2920e",
         "description": "WLED wled_818DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_818DM/stable/wled_818DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_818DM/stable/wled_818DM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_18P/stable/wled_WLE_18P_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_18P/stable/wled_WLE_18P_16.0.1.bin"
       }
     ],
     "wled_WLE_306DM": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 53,
-        "checksum": "953f523e658cef633e79c596fd30482193e60509585180960366dd21fcfb551e",
+        "size": 1305216,
+        "checksum": "cc57486b4d7c56b64901df026cd4715ffc318d35081f9ae2b4cd2022e2a4ba37",
         "description": "WLED wled_WLE_306DM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_306DM/stable/wled_WLE_306DM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_306DM/stable/wled_WLE_306DM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_306DM/stable/wled_WLE_306DM_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_306DM/stable/wled_WLE_306DM_16.0.1.bin"
       }
     ],
     "wled_WLE_A": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 49,
-        "checksum": "293831c83d8c17ae05070c6edf2fa85aae8689b5b4035b9687a8d7dbbc443eb8",
+        "size": 919184,
+        "checksum": "b855c5dadf37f02fe0f04ba053239e0f25c7c89f4a660db112548f608da05d29",
         "description": "WLED wled_WLE_A v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_A/stable/wled_WLE_A_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_A/stable/wled_WLE_A_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_A/stable/wled_WLE_A_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_A/stable/wled_WLE_A_16.0.1.bin"
       }
     ],
     "wled_WLE_ACLE": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 52,
-        "checksum": "c4698aa5060e3f0cb3d4937b4f5b77bccb4a3a82e8a70c81fe09b82f92a12202",
+        "size": 1305024,
+        "checksum": "0d1c8505bebaf841c4d8c8c9bf979e4896a8e5e54eb9f7c8b2dbb21b5d644e5d",
         "description": "WLED wled_WLE_ACLE v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_ACLE/stable/wled_WLE_ACLE_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_ACLE/stable/wled_WLE_ACLE_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_ACLE/stable/wled_WLE_ACLE_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_ACLE/stable/wled_WLE_ACLE_16.0.1.bin"
       },
       {
-        "version": "1.1.0-beta1",
+        "version": "16.0.1-beta1",
         "channel": "beta",
         "factory": false,
-        "size": 47,
-        "checksum": "da418227600bc7fffd37ad7b51a18df16bdc1755567ab652db0de64aa68a0536",
+        "size": 1305024,
+        "checksum": "0d1c8505bebaf841c4d8c8c9bf979e4896a8e5e54eb9f7c8b2dbb21b5d644e5d",
         "description": "v1.1.0-beta1 测试版：ACLE 调光曲线微调，仅供内部测试，请勿用于量产设备。",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_ACLE/beta/wled_WLE_ACLE_1.1.0-beta1.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_ACLE/beta/wled_WLE_ACLE_1.1.0-beta1.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_ACLE/beta/wled_WLE_ACLE_16.0.1-beta1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_ACLE/beta/wled_WLE_ACLE_16.0.1-beta1.bin"
       }
     ],
     "wled_WLE_ADM": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 51,
-        "checksum": "a3e589c8131dd786d8be0fdc3e47f8c0dd68c85783275bc9f9b94b49eb6fe764",
+        "size": 1305040,
+        "checksum": "86028e84777a88d444c86adf52922bc5e7d258cdb26fa3b2fcd22566bd6f4f04",
         "description": "WLED wled_WLE_ADM v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_ADM/stable/wled_WLE_ADM_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_ADM/stable/wled_WLE_ADM_1.0.0.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_WLE_ADM/stable/wled_WLE_ADM_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_WLE_ADM/stable/wled_WLE_ADM_16.0.1.bin"
       }
     ],
     "wled_Z_101_102": [
       {
-        "version": "1.0.0",
+        "version": "16.0.1",
         "channel": "stable",
         "factory": false,
-        "size": 53,
-        "checksum": "95cfadc4f6ca759bbbd4b975947ff0d78f914bcff4584b5773f595c1952c6294",
-        "description": "WLED wled_Z_101_102 v1.0.0 初始版本（占位说明，请替换为真实更新日志）",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_Z_101_102/stable/wled_Z_101_102_1.0.0.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_Z_101_102/stable/wled_Z_101_102_1.0.0.bin"
+        "size": 1324368,
+        "checksum": "ffc06e4cb3c551843ff3610de1916fc957b61cfde414a8335865c5dc47ccd7e9",
+        "description": "WLED wled_Z_101_102 v16.0.1 初始版本（占位说明，请替换为真实更新日志）",
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_Z_101_102/stable/wled_Z_101_102_16.0.1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_Z_101_102/stable/wled_Z_101_102_16.0.1.bin"
       },
       {
-        "version": "1.1.0-beta1",
+        "version": "16.0.1-beta1",
         "channel": "beta",
         "factory": false,
-        "size": 48,
-        "checksum": "9babece2b6b3e219d57821b3ae358fecbe0c65f9f5a88562f051bd3afe37c9df",
+        "size": 1324368,
+        "checksum": "ffc06e4cb3c551843ff3610de1916fc957b61cfde414a8335865c5dc47ccd7e9",
         "description": "v1.1.0-beta1 测试版：Z_101/102 网口稳定性验证，仅供内部测试。",
-        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_Z_101_102/beta/wled_Z_101_102_1.1.0-beta1.bin",
-        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_Z_101_102/beta/wled_Z_101_102_1.1.0-beta1.bin"
+        "url_github": "https://raw.githubusercontent.com/jacker-25/WLED-Firmware-Collection/main/firmwares/wled_Z_101_102/beta/wled_Z_101_102_16.0.1-beta1.bin",
+        "url_gitee": "https://gitee.com/jacker-25/WLED-Firmware-Collection/raw/main/firmwares/wled_Z_101_102/beta/wled_Z_101_102_16.0.1-beta1.bin"
       }
     ]
   }

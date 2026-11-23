@@ -4,9 +4,9 @@
     "repo": "WLED-Firmware-Collection",
     "branch": "main"
   },
-  "updated_at": "2026-11-22T10:23:28.570Z",
+  "updated_at": "2026-11-23T08:33:02.262Z",
   "model_count": 14,
-  "bin_count": 11,
+  "bin_count": 10,
   "models": [
     {
       "id": "DOM-WLE-ACLE",
