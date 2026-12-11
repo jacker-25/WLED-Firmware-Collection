@@ -40,7 +40,8 @@ function sha256(buf) { return createHash('sha256').update(buf).digest('hex'); }
 
 function parseName(file) {
   // <binName>_<version>.bin  或  <binName>_<version>.factory.bin
-  const m = file.match(/^(.+?)_([0-9][0-9A-Za-z.\-]*?)(\.factory)?\.bin$/);
+  // 版本号允许 V/v 前缀（如 V16.0.1），捕获时去掉
+  const m = file.match(/^(.+?)_[Vv]?([0-9][0-9A-Za-z.\-]*?)(\.factory)?\.bin$/);
   if (!m) return null;
   return { bin: m[1], version: m[2], factory: !!m[3] };
 }

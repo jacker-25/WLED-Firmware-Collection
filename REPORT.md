@@ -1,6 +1,6 @@
 # WLED 固件构建报告
 
-生成时间：2026-11-23T08:33:02.262Z
+生成时间：2026-12-11T10:10:27.030Z
 
 账号：jacker-25/WLED-Firmware-Collection@main
 
@@ -39,18 +39,18 @@
 
 | bin 包 | 通道 | 版本 | 大小 | 偏移 | 文件名 |
 |---|---|---|---|---|---|
-| wled_804DM | stable | 16.0.1 | 1293.3KB | 0x10000 | wled_804DM_16.0.1.bin |
-| wled_806DM | stable | 16.0.1 | 1293.3KB | 0x10000 | wled_806DM_16.0.1.bin |
-| wled_815DM | stable | 16.0.1 | 1293.3KB | 0x10000 | wled_815DM_16.0.1.bin |
-| wled_816DM | stable | 16.0.1 | 1293.3KB | 0x10000 | wled_816DM_16.0.1.bin |
-| wled_WLE_18P | stable | 16.0.1 | 1274.7KB | 0x10000 | wled_WLE_18P_16.0.1.bin |
-| wled_WLE_306DM | stable | 16.0.1 | 1274.6KB | 0x10000 | wled_WLE_306DM_16.0.1.bin |
-| wled_WLE_A | stable | 16.0.1 | 897.6KB | 0x10000 | wled_WLE_A_16.0.1.bin |
-| wled_WLE_ACLE | stable | 16.0.1 | 1274.4KB | 0x10000 | wled_WLE_ACLE_16.0.1.bin |
-| wled_WLE_ACLE | beta | 16.0.1-beta1 | 1274.4KB | 0x10000 | wled_WLE_ACLE_16.0.1-beta1.bin |
-| wled_WLE_ADM | stable | 16.0.1 | 1274.5KB | 0x10000 | wled_WLE_ADM_16.0.1.bin |
-| wled_Z_101_102 | stable | 16.0.1 | 1293.3KB | 0x10000 | wled_Z_101_102_16.0.1.bin |
-| wled_Z_101_102 | beta | 16.0.1-beta1 | 1293.3KB | 0x10000 | wled_Z_101_102_16.0.1-beta1.bin |
+| wled_804DM | stable | 16.0.1 | 1293.8KB | 0x10000 | wled_804DM_16.0.1.bin |
+| wled_806DM | stable | 16.0.1 | 1294.0KB | 0x10000 | wled_806DM_16.0.1.bin |
+| wled_815DM | stable | 16.0.1 | 1293.8KB | 0x10000 | wled_815DM_16.0.1.bin |
+| wled_816DM | stable | 16.0.1 | 1293.8KB | 0x10000 | wled_816DM_16.0.1.bin |
+| wled_WLE_18P | stable | 16.0.1 | 1275.1KB | 0x10000 | wled_WLE_18P_16.0.1.bin |
+| wled_WLE_306DM | stable | 16.0.1 | 1275.1KB | 0x10000 | wled_WLE_306DM_16.0.1.bin |
+| wled_WLE_A | stable | 16.0.1 | 1275.0KB | 0x10000 | wled_WLE_A_16.0.1.bin |
+| wled_WLE_ACLE | stable | 16.0.1 | 1274.9KB | 0x10000 | wled_WLE_ACLE_16.0.1.bin |
+| wled_WLE_ACLE | beta | 16.0.1-beta1 | 1274.9KB | 0x10000 | wled_WLE_ACLE_16.0.1-beta1.bin |
+| wled_WLE_ADM | stable | 16.0.1 | 1275.0KB | 0x10000 | wled_WLE_ADM_16.0.1.bin |
+| wled_Z_101_102 | stable | 16.0.1 | 1293.8KB | 0x10000 | wled_Z_101_102_16.0.1.bin |
+| wled_Z_101_102 | beta | 16.0.1-beta1 | 1293.8KB | 0x10000 | wled_Z_101_102_16.0.1-beta1.bin |
 
 ## ✅ 检查通过
 
